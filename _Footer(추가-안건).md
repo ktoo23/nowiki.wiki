@@ -1,0 +1,2 @@
+- FSD설정 (component / components)
+- 파일 정리 (utils폴더의 category.ts)
